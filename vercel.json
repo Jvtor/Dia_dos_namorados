@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/feliz-dia-dos-namorados-dandara.html" }
+  ]
+}
